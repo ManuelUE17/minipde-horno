@@ -20,7 +20,8 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest>=8",
-    "ruff>=0.8"
+    "ruff>=0.8",
+    "sympy>=1.12"
 ]
 
 [tool.setuptools.packages.find]
