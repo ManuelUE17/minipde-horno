@@ -8,7 +8,7 @@ en Derivadas Parciales**.
 Resuelve con diferencias finitas conservativas (balance de energía en cada celda) el problema
 
 ```math
--\frac{d}{dx}\left(k(x)\,\frac{du}{dx}\right)=q(x),\quad 0<x<L,\qquad u(0)=u_0,\qquad -k(L)\,u'(L)=h\,\bigl[u(L)-u_\infty\bigr]
+-\frac{d}{dx}\left(k(x)\,\frac{du}{dx}\right)=q(x),\quad 0 \lt x \lt L,\qquad u(0)=u_0,\qquad -k(L)\,u'(L)=h\,\bigl[u(L)-u_\infty\bigr]
 ```
 
 Aplicación: placa de 10 mm con gradiente funcional, de acero en la cara refrigerada (x = 0) a circona
